@@ -1,5 +1,10 @@
 # Sprite Atlas Packing Spec Skill for ChatGPT/Codex
 
+![MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![Animated demo](demo.gif)
+
+
 A sprite atlas packing spec skill for ChatGPT/Codex that specifies sprite atlas packing: trimming, padding, naming, and engine import metadata.
 
 This sprite atlas packing spec is for creators and builders who use ChatGPT/Codex and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable sprite atlas packing spec workflow instead of improvising each time.
